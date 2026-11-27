@@ -1,16 +1,19 @@
-## Hi there 👋
+![Mohammed Alhady](gh_banner.png)
 
-<!--
-**Mohammed-Alhady/Mohammed-Alhady** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Mohammed Alhady · محمد الهادي
 
-Here are some ideas to get you started:
+Full Stack Developer from Tripoli, Libya. I build management systems and web platforms for organizations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Selected work**
+
+- **Tahkeem** — competition judging platform for the General Authority of Awqaf (offline hall device + online system), used in 4 national competitions.
+- **Al-Masar Al-Hadary** — public site, editorial dashboard and researcher space (Vue, Express, PostgreSQL).
+- **Optimum System** — business management system.
+
+**Stack**
+
+`ASP.NET Core` `Laravel` `React` `Next.js` `Vue` `SQL Server` `PostgreSQL` `Clean Architecture` `REST APIs`
+
+**Find me**
+
+[Website](https://mohammed-alhady.netlify.app) · [LinkedIn](https://www.linkedin.com/in/moalhady) · [Telegram](https://t.me/MoAlhady)
